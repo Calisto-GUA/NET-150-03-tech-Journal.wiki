@@ -14,6 +14,7 @@ we found out how to ping other people next to us and we found out how out ping w
 what i found interesting was how the computers communicate with each other in the classroom when we pinged them,
 
 overall I had fun with this lab as it expanded my knowledge about networking and how the computers communicate ajd it built upon the knowledge I already knew previously
+
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 LAB-2.1
 This was lab 2-1, in this lab we used a simulation called packet tracer to ping virtual computers via ports.
