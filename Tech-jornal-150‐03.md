@@ -1,4 +1,19 @@
+LAB 1.1
+we enabled a new VM for windows 10 and we set up Kali, was well we ensured that wireshark was installed on the system.
 
+after we set those up which were really easy we started out lab.
+
+to start it we tested our ip address using ipconfig
+
+the computers are quite slow and in the second half of the lab which I'm doing the google aspect of it timed out so many times
+
+it timed out doing the google part which i think is quite interesting
+
+we found out how to ping other people next to us and we found out how out ping website and our school, its actually really cool
+
+what i found interesting was how the computers communicate with each other in the classroom when we pinged them,
+
+overall I had fun with this lab as it expanded my knowledge about networking and how the computers communicate ajd it built upon the knowledge I already knew previously
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 LAB-2.1
 This was lab 2-1, in this lab we used a simulation called packet tracer to ping virtual computers via ports.
