@@ -26,3 +26,19 @@ some problems I ran into were inputting the wrong ip and gate info which someone
 This lab tho overall was quite fun and easy, a part I did find confusing was setting up packet tracer environment for the lab. As a first time user is was a little hard to understand especially since the directions I felt weren't as thorough. Also the images looked a little bit different which did also confuse me but when it all clicked it made so much sense lol
 
 I can use the information from this lab for my future as this type of networking will be really useful in my field.
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+Lab 2.2
+
+right now in the lab the programs aren't working as much, I currently find the instructions very unclear.
+
+the more difficult part of the process was determining the default ip gateway.
+
+We pinged the default gateway and it gave us the packets and the confusing part was getting there.
+
+in the lab we set up Wireshark and learn how to ping and capture packets of information being sent.
+
+I will definitely use the tools in this lab, mainly the "ping" and the "Ip route show" mainly because when it shows me the normal Ip gateway it is confusing because the screen displays 4 and its difficult to see which is the main one. this way it can help me make that easier on myself. The lab was confusing but I did actually find it quite interesting and that challenges made me learn more and it was kind of a learn as you go process. it also taught us how to go through Wireshark and figure out exactly what we are looking for. which wasn't as clear in the instructions and it obviously didn't help that I had put the wrong Ip address in before;. that's why the command that shows the default gateway i like because that's what really helped me get through the lab
+
+we learned what amac address is and how its linked to a computer, its a unique set of numbers linked to a computers network interface
+
+we also learned how to use wireshark, which is actually pretty easy. you select the network you want and then you can just click the shark button and it starts capturing all the pings. which we enabled using the control pannel.
