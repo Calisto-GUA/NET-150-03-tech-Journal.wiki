@@ -42,3 +42,13 @@ I will definitely use the tools in this lab, mainly the "ping" and the "Ip route
 we learned what amac address is and how its linked to a computer, its a unique set of numbers linked to a computers network interface
 
 we also learned how to use wireshark, which is actually pretty easy. you select the network you want and then you can just click the shark button and it starts capturing all the pings. which we enabled using the control pannel.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Lab 3.1
+
+This lab we used the pinging techniques we used in previous labs
+
+we looked at ARP information and saw what was being transferred from one computer to another. we pinged each others computers to see the traffic that came through for both of them. this was a relatively short lab but I will however use the information learned. mainly for how a computer pings other ones as well its a good tool to see who is on what networks and who is who, so if I'm trying to see what people are sending or from what device they are on its easier too. it also gave me another opportunity to try new things with Wireshark and taught ,me how to clear my ip data cache with commands and find workarounds that will work of others don't.
+
+We then tried to see how we can ping googles servers and see if we can tell them apart from our own to googles, which I found out is very hard unless the pings literally told me what my default port was.
