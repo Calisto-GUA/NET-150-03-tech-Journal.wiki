@@ -58,4 +58,6 @@ We then tried to see how we can ping googles servers and see if we can tell them
 lab 3.2
 We continued with pinging each others computers and pining the google address to see what happens with MAC addresses and seeing if they are the same or change
 
-we pinged each other to see i9f there was any difference in the mac address then we pinged each other at the exact same and all it did was swap the source destination for each time like our computers were talking to each other. overall the skills used will be really helpful and the requests for how to get my ip address and identify what computer is what. this lab was really similar to what we worked on in the las t lab.
+we pinged each other to see i9f there was any difference in the mac address then we pinged each other at the exact same and all it did was swap the source destination for each time like our computers were talking to each other. overall the skills used will be really helpful and the requests for how to get my ip address and identify what computer is what. this lab was really similar to what we worked on in the last lab.
+
+there werent any problems with the lab since it was quick.
