@@ -60,4 +60,10 @@ We continued with pinging each others computers and pining the google address to
 
 we pinged each other to see i9f there was any difference in the mac address then we pinged each other at the exact same and all it did was swap the source destination for each time like our computers were talking to each other. overall the skills used will be really helpful and the requests for how to get my ip address and identify what computer is what. this lab was really similar to what we worked on in the last lab.
 
-there werent any problems with the lab since it was quick.
+there weren't any problems with the lab since it was quick.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Lab 4.1 and 4.2
+
+In this lab we have been exploring our ip addresses and how to identifying them and then we learned how to code them in binary, as well how to identify what the levels were of each and what components were the most useful to us. For the seckd\
