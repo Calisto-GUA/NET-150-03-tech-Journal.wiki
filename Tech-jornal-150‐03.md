@@ -67,3 +67,12 @@ there weren't any problems with the lab since it was quick.
 Lab 4.1 and 4.2
 
 In this lab we have been exploring our ip addresses and how to identifying them and then we learned how to code them in binary, as well how to identify what the levels were of each and what components were the most useful to us. For the second Lab I personally was not mentally or physically Ok which dud lead to me having trouble during it. the main trouble I had ws using the software as for me atleast it isnt as user friendly and is somewhat confusing. a problem I had as well was the virtual connection wasnt exactly connecting because in the lab there are 2 circles and if both are green it has connection. I had the issue of where 1 would connect and the other would stay red. asking the person next to me tho did help my issue which I am thankful for. overall this lab did teach me very well about IP addresses and how they are used and how we can calculate other components using the IP address, altho binary is still a mystery to me lol. 
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Lab 5-1
+
+in this lab we ran a simulation in packet tracer where we pinged a computer from another one and aw how it was pinged and how to set the IP addresses for the computers
+
+We had to individually set up the IP addresses for every computer which was a tedious process but it did really teach us some useful information. we had to set up the switches and routers so that we were able to ping the other computer even though we had 5. we only wanted to ping one and that one was across the board from us so not directly next to us. we had multiple to act as like a real world scenario where there wont just be 2 computers and you would have to go look around for that other computers IP. The lab did teach me very useful tips and tricks on IP addresses that I can definitely see myself using in future classes. knowing how to connect systems together is a great tool and a very useful one that I will use through school. Mainly with switches and routers
