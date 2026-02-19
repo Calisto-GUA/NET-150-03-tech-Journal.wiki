@@ -76,3 +76,8 @@ Lab 5-1
 in this lab we ran a simulation in packet tracer where we pinged a computer from another one and aw how it was pinged and how to set the IP addresses for the computers
 
 We had to individually set up the IP addresses for every computer which was a tedious process but it did really teach us some useful information. we had to set up the switches and routers so that we were able to ping the other computer even though we had 5. we only wanted to ping one and that one was across the board from us so not directly next to us. we had multiple to act as like a real world scenario where there wont just be 2 computers and you would have to go look around for that other computers IP. The lab did teach me very useful tips and tricks on IP addresses that I can definitely see myself using in future classes. knowing how to connect systems together is a great tool and a very useful one that I will use through school. Mainly with switches and routers
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+Lab 7
+
