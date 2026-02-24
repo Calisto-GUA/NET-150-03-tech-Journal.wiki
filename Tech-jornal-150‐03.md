@@ -83,3 +83,9 @@ Lab 6.1
 
 In this lab we set up packet tracer and we made our own networked based on a model given to us in class. we had to assign everything from scratch for this lab including subnets and IP addresses.
 I'd say what was most challenging was if you had an issue with a IP address you had to go back and look for what could have been messed up. altho I did find a command which helped me do that quicker when i only had 2 issues. The tedious part was inputting every individual IP address and subnet mask. it was actually pretty fun tho and exploring on my own did allow me to find things to make it easier for myself. i did discover how to add the ip addresses from the routers for my pcs so i did not have to click on each individual. that information i will carry on with me. it was fun to calculate the ip addresses and subnets and was very useful to use the chart to help aid with the process.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Lab 7.1
+
+In this lab we used our windows vm to use wireshark to ping and capture packets. the question that was asked of us for this lab is how do we think that the traceroute finds the paths between the netowrks and the source. now I assume that it goes from router to router almost bouncing around until it hits its desintation. maybe like a trial and error until it hits the target. which would be the no reply errors until it gets the one that it needs
