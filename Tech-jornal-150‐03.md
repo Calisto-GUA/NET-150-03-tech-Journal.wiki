@@ -88,4 +88,4 @@ I'd say what was most challenging was if you had an issue with a IP address you 
 
 Lab 7.1
 
-In this lab we used our windows vm to use wireshark to ping and capture packets. the question that was asked of us for this lab is how do we think that the traceroute finds the paths between the netowrks and the source. now I assume that it goes from router to router almost bouncing around until it hits its desintation. maybe like a trial and error until it hits the target. which would be the no reply errors until it gets the one that it needs
+In this lab we used our windows vm to use wireshark to ping and capture packets. the question that was asked of us for this lab is how do we think that the traceroute finds the paths between the netowrks and the source. now I assume that it goes from router to router almost bouncing around until it hits its destination. maybe like a trial and error until it hits the target. which would be the no reply errors until it gets the one that it needs. then when it gets to the destination it can follow the same path and reply to the ping and tracert request.
