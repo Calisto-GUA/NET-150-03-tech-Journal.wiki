@@ -89,3 +89,11 @@ I'd say what was most challenging was if you had an issue with a IP address you 
 Lab 7.1
 
 In this lab we used our windows vm to use wireshark to ping and capture packets. the question that was asked of us for this lab is how do we think that the traceroute finds the paths between the netowrks and the source. now I assume that it goes from router to router almost bouncing around until it hits its destination. maybe like a trial and error until it hits the target. which would be the no reply errors until it gets the one that it needs. then when it gets to the destination it can follow the same path and reply to the ping and tracert request.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Lab 8.1
+
+In this lab we learned how to create static routes which connected networks and computers that weren't connected which allowed us to ping them which was the issue we were trying to solve where they were un-ping-able giving the message "destination unreachable". when configuring you have to first enable the router by using "enable" then go into the terminal by typing "config terminal". you first do the the ip route then your network destination address and then the subnet mask and next hop ip address for the remote network and router. then that should allow you to create a static network and you can test that by seeing if you are able to ping another pc on a different network with a different default gateway address.
+
+This lab was actually really useful and some of the information used I used on the final which was a good pre knowledge thing im not sure the word for it. But knowing this will definitely be easier for future labs if i encounter this issue :)
