@@ -97,3 +97,10 @@ Lab 8.1
 In this lab we learned how to create static routes which connected networks and computers that weren't connected which allowed us to ping them which was the issue we were trying to solve where they were un-ping-able giving the message "destination unreachable". when configuring you have to first enable the router by using "enable" then go into the terminal by typing "config terminal". you first do the the ip route then your network destination address and then the subnet mask and next hop ip address for the remote network and router. then that should allow you to create a static network and you can test that by seeing if you are able to ping another pc on a different network with a different default gateway address.
 
 This lab was actually really useful and some of the information used I used on the final which was a good pre knowledge thing im not sure the word for it. But knowing this will definitely be easier for future labs if i encounter this issue :)
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Lab 8.2
+
+In this lab we worked more on static routing and did another version where we needed to ping and create static routes. overall I was able to use knowledge from last class for this lab and I did have to learn a few troubleshooting steps myself to make sure that it all worked. I did have some trouble but I feel that I did gain those valuable troubleshooting steps in exchange for the issues I had.
