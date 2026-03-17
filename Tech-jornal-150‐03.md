@@ -104,3 +104,13 @@ This lab was actually really useful and some of the information used I used on t
 Lab 8.2
 
 In this lab we worked more on static routing and did another version where we needed to ping and create static routes. overall I was able to use knowledge from last class for this lab and I did have to learn a few troubleshooting steps myself to make sure that it all worked. I did have some trouble but I feel that I did gain those valuable troubleshooting steps in exchange for the issues I had.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Lab 9.1
+
+In this lab we learned how to use RIPv2 in routing protocols. we first though had to make sure that the
+
+To configure RIPv2 on a Cisco router, you first enter global configuration mode and type router rip to enable the RIP routing protocol. Next, you specify version 2 to ensure the router uses RIPv2, which supports subnet masks and multicast updates. Finally, you use the network command followed by each directly connected network address to tell the router which networks to advertise to its neighbors. Once this is configured on all routers, they will automatically share routing information with each other and update their routing tables without any manual static route entries needed.
+
+I did have some issues but that was setting up the lab mainly with some obvious miss inputs for the IP addresses for example. which using show IP route allowed me to easily fix. overall I had very minimal issues with the lab and my computers were all able to ping eachother in the end which was the main part. i was confused when a rip file didnt show up but it just took it a few for it to show up properly.
