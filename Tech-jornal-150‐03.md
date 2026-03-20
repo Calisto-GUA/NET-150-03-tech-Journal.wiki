@@ -114,3 +114,13 @@ In this lab we learned how to use RIPv2 in routing protocols. we first though ha
 To configure RIPv2 on a Cisco router, you first enter global configuration mode and type router rip to enable the RIP routing protocol. Next, you specify version 2 to ensure the router uses RIPv2, which supports subnet masks and multicast updates. Finally, you use the network command followed by each directly connected network address to tell the router which networks to advertise to its neighbors. Once this is configured on all routers, they will automatically share routing information with each other and update their routing tables without any manual static route entries needed.
 
 I did have some issues but that was setting up the lab mainly with some obvious miss inputs for the IP addresses for example. which using show IP route allowed me to easily fix. overall I had very minimal issues with the lab and my computers were all able to ping eachother in the end which was the main part. i was confused when a rip file didnt show up but it just took it a few for it to show up properly.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Lab 9.2
+
+In this lab we set up OSPFv2 in packet tracer so we could directly connect the networks together
+
+In this lab I set up OSPFv2 on three routers called R1, R2, and R3 so that they could automatically learn about each other's networks instead of having to manually type in static routes. To do this I went into each router and used the router ospf 1 command, then told each router which networks it was directly connected to using network statements with wildcard masks. Once everything was configured the routers were able to find each other and share routing information, which I verified by running show ip ospf neighbor and seeing a FULL state next to each neighbor. I also ran show ip route ospf which showed me all the routes each router learned, and I could see that closer networks had a lower cost while networks that were farther away had a higher cost.
+
+some issues that I encountered were just the typical ones of trying to send a packet and it failing at first but then I tried again and it only needed to fail once to work. and of course knowing me I had a relatively large amount of typos but going back I was able to correct them and continue on smoothly through the lab
