@@ -127,7 +127,7 @@ some issues that I encountered were just the typical ones of trying to send a pa
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-10.1
+lab 10.1
 
 
 In this lab, I configured a Cisco 3560 Multilayer Switch to route packets between three different subnets by assigning IP addresses to each of its interfaces and using it as the default gateway for all three PCs
