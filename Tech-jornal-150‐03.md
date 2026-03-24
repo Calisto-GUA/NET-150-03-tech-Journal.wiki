@@ -141,3 +141,14 @@ Lab 10.2
 In this lab, I built a simple network in Packet Tracer by placing four PCs and a 2950-24 switch into the workspace and assigning each PC its own IP address on the same subnet. Before connecting any cables, I explored how the devices had no IP addresses and empty ARP and MAC address tables since no communication had taken place yet. After connecting each PC to the switch using straight-through Ethernet cables, I was able to successfully ping between all four computers, which caused the switch to learn and store each PC's MAC address in its address table. Overall, this lab helped me understand how switches learn MAC addresses through network traffic and how devices on the same subnet can communicate directly without needing a router
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Lab 10.3
+In this lab, I configured a two-network topology in Packet Tracer using a router to connect a laptop on the Foster network to a server on the Skiff network, then analyzed HTTP traffic using Simulation Mode
+
+To use Simulation Mode, I clicked the stopwatch icon in the bottom-right corner of Packet Tracer, which let me step through packets hop-by-hop using the Capture/Forward button and inspect the Layer 2 and Layer 3 details of each packet like MAC addresses and IP addresses
+
+To save a router's configuration so it survives a reboot, I clicked on the router, went to the Config tab, and hit the Save NVRAM button, which writes the running config to memory so nothing is lost when the router is power cycled
+
+One useful tip I picked up is that when a ping fails, it helps to ping the router's interface first before pinging the final destination, since this helps narrow down exactly where the connection is breaking. I also learned to always check that the port status is turned on for each router interface in the Config tab, since Packet Tracer leaves them off by default and this is one of the most common reasons pings fail. Another trick is to use the automatic lightning bolt cable tool instead of manually picking cable types, since Packet Tracer will automatically choose the correct cable and prevent connection errors
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
