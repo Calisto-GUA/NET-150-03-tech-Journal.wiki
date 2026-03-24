@@ -133,3 +133,11 @@ lab 10.1
 In this lab, I configured a Cisco 3560 Multilayer Switch to route packets between three different subnets by assigning IP addresses to each of its interfaces and using it as the default gateway for all three PCs
 
 To set the IP and subnet mask on the switch, I clicked on it, went to the Config tab, and selected each FastEthernet interface one at a time since every interface needed its own unique IP address and subnet mask. I also had to make sure IP Routing was enabled or else the switch wouldn't route traffic between the different subnets. To observe the packets moving through the network, I clicked the Simulation button in the bottom-right corner of Packet Tracer, which opened up a panel where I could step through each packet one at a time. Since there were way too many protocols showing up by default, I clicked "Show All/None" to clear everything out and then used "Edit Filters" to check only the ICMP box so I could focus on just the ping packets I needed to analyze
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Lab 10.2
+
+In this lab, I built a simple network in Packet Tracer by placing four PCs and a 2950-24 switch into the workspace and assigning each PC its own IP address on the same subnet. Before connecting any cables, I explored how the devices had no IP addresses and empty ARP and MAC address tables since no communication had taken place yet. After connecting each PC to the switch using straight-through Ethernet cables, I was able to successfully ping between all four computers, which caused the switch to learn and store each PC's MAC address in its address table. Overall, this lab helped me understand how switches learn MAC addresses through network traffic and how devices on the same subnet can communicate directly without needing a router
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
