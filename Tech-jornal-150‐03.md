@@ -124,3 +124,12 @@ In this lab we set up OSPFv2 in packet tracer so we could directly connect the n
 In this lab I set up OSPFv2 on three routers called R1, R2, and R3 so that they could automatically learn about each other's networks instead of having to manually type in static routes. To do this I went into each router and used the router ospf 1 command, then told each router which networks it was directly connected to using network statements with wildcard masks. Once everything was configured the routers were able to find each other and share routing information, which I verified by running show ip ospf neighbor and seeing a FULL state next to each neighbor. I also ran show ip route ospf which showed me all the routes each router learned, and I could see that closer networks had a lower cost while networks that were farther away had a higher cost.
 
 some issues that I encountered were just the typical ones of trying to send a packet and it failing at first but then I tried again and it only needed to fail once to work. and of course knowing me I had a relatively large amount of typos but going back I was able to correct them and continue on smoothly through the lab
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+10.1
+
+
+In this lab, I configured a Cisco 3560 Multilayer Switch to route packets between three different subnets by assigning IP addresses to each of its interfaces and using it as the default gateway for all three PCs
+
+To set the IP and subnet mask on the switch, I clicked on it, went to the Config tab, and selected each FastEthernet interface one at a time since every interface needed its own unique IP address and subnet mask. I also had to make sure IP Routing was enabled or else the switch wouldn't route traffic between the different subnets. To observe the packets moving through the network, I clicked the Simulation button in the bottom-right corner of Packet Tracer, which opened up a panel where I could step through each packet one at a time. Since there were way too many protocols showing up by default, I clicked "Show All/None" to clear everything out and then used "Edit Filters" to check only the ICMP box so I could focus on just the ping packets I needed to analyze
