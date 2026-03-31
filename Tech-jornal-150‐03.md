@@ -152,3 +152,12 @@ To save a router's configuration so it survives a reboot, I clicked on the route
 One useful tip I picked up is that when a ping fails, it helps to ping the router's interface first before pinging the final destination, since this helps narrow down exactly where the connection is breaking. I also learned to always check that the port status is turned on for each router interface in the Config tab, since Packet Tracer leaves them off by default and this is one of the most common reasons pings fail. Another trick is to use the automatic lightning bolt cable tool instead of manually picking cable types, since Packet Tracer will automatically choose the correct cable and prevent connection errors
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Lab 11.1
+
+
+In this lab, I configured VLANs across three floor switches in Cisco Packet Tracer, assigned PCs to their correct VLANs, set up trunk links between switches, and verified that PCs on the same VLAN could ping each other while PCs on different VLANs could not.
+
+i learned to create VLANs on a Cisco 2960 switch using the VLAN Database section under the Config tab, where you assign a VLAN number and name like ENG, MKT, or ACT, and I didn't realize at first that adding them to the database doesn't do anything by itself since you still have to assign ports to them separately. Those ports are called access ports, and I configured them on the FastEthernet interfaces where the PCs plug in, setting Fa0/1 to VLAN 10, Fa0/2 to VLAN 20, and Fa0/3 to VLAN 30 on every floor switch, which was tricky because plugging a PC into the wrong port would put it in the wrong VLAN and break the pings. I actually ran into that exact issue with MKT-PC2 and fixing the port assignment was what finally got things working. On top of that I also had to configure trunk ports on the GigabitEthernet interfaces connecting the switches together, which carry traffic from all three VLANs at once, and the 2nd floor switch was the most involved since it connects to both other switches and needed both GigabitEthernet 0/1 and 0/2 set as trunks with VLANs 10, 20, and 30 allowed
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
