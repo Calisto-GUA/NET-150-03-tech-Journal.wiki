@@ -161,3 +161,11 @@ In this lab, I configured VLANs across three floor switches in Cisco Packet Trac
 i learned to create VLANs on a Cisco 2960 switch using the VLAN Database section under the Config tab, where you assign a VLAN number and name like ENG, MKT, or ACT, and I didn't realize at first that adding them to the database doesn't do anything by itself since you still have to assign ports to them separately. Those ports are called access ports, and I configured them on the FastEthernet interfaces where the PCs plug in, setting Fa0/1 to VLAN 10, Fa0/2 to VLAN 20, and Fa0/3 to VLAN 30 on every floor switch, which was tricky because plugging a PC into the wrong port would put it in the wrong VLAN and break the pings. I actually ran into that exact issue with MKT-PC2 and fixing the port assignment was what finally got things working. On top of that I also had to configure trunk ports on the GigabitEthernet interfaces connecting the switches together, which carry traffic from all three VLANs at once, and the 2nd floor switch was the most involved since it connects to both other switches and needed both GigabitEthernet 0/1 and 0/2 set as trunks with VLANs 10, 20, and 30 allowed
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+11.2 LAB
+
+In this lab, I configured a secure wireless LAN in Packet Tracer using WPA2 encryption and connected three laptops to a web server through a wired router.
+
+I started by setting up the WRT300N wireless router through its GUI, configuring a static WAN IP, enabling DHCP for the wireless clients, and setting WPA2-Personal with AES encryption and a hidden SSID. Then I installed WPC300N wireless NICs on each laptop and manually created a wireless profile with the SSID and passphrase since broadcast was disabled. After that I configured the 1841 router's two FastEthernet interfaces and added a static route so traffic from the wireless subnet could reach the web server on the 192.168.30.0 network. Finally I verified everything worked by opening the web browser on Laptop2 and Laptop3 and successfully loading the web server page at 192.168.30.10.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------
